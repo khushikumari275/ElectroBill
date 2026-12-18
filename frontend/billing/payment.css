@@ -1,0 +1,168 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f1f5f9;
+    color: #172554;
+}
+
+.topbar {
+    background: #071b3a;
+    color: white;
+    padding: 18px 6%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.topbar h2 {
+    font-size: 25px;
+}
+
+.topbar h2 span {
+    color: #38bdf8;
+}
+
+.back-link {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.container {
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+.page-heading {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.page-heading h1 {
+    font-size: 29px;
+    margin-bottom: 10px;
+}
+
+.page-heading p {
+    color: #64748b;
+}
+
+.payment-card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.06);
+}
+
+.payment-card h2 {
+    color: #071b3a;
+    margin-bottom: 20px;
+}
+
+.detail-row {
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    padding: 15px 0;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.detail-row span {
+    color: #64748b;
+}
+
+.detail-row strong {
+    text-align: right;
+}
+
+.detail-row.total {
+    font-size: 20px;
+    margin-top: 10px;
+    border-bottom: none;
+}
+
+.detail-row.total strong {
+    color: #1685d4;
+}
+
+.payment-heading {
+    margin-top: 30px;
+}
+
+.payment-option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    margin-bottom: 12px;
+    cursor: pointer;
+}
+
+.payment-option:hover {
+    border-color: #1685d4;
+    background: #f0f9ff;
+}
+
+.payment-option input {
+    accent-color: #1685d4;
+    width: 17px;
+    height: 17px;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background: #1685d4;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #071b3a;
+}
+
+.demo-note {
+    margin-top: 20px;
+    padding: 12px;
+    background: #eff6ff;
+    color: #1e40af;
+    border-radius: 7px;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+#paymentMessage {
+    margin-top: 15px;
+    text-align: center;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    .container {
+        margin: 20px auto;
+        padding: 15px;
+    }
+
+    .payment-card {
+        padding: 20px;
+    }
+
+    .page-heading h1 {
+        font-size: 24px;
+    }
+}

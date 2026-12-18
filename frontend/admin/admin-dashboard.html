@@ -1,0 +1,268 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Dashboard | ElectroBill</title>
+
+    <link rel="stylesheet" href="admin-dashboard.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <h2 class="logo">ElectroBill</h2>
+
+            <p class="sidebar-title">ADMIN PANEL</p>
+
+            <nav>
+                <a href="#overview" class="active">Dashboard</a>
+                <a href="#customers">Manage Customers</a>
+                <a href="#bills">Manage Bills</a>
+                <a href="#payments">Payments</a>
+                <a href="#reports">Reports</a>
+            </nav>
+
+            <a href="admin-login.html" class="logout-link">
+                Logout
+            </a>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+
+        <main class="main-content">
+
+            <!-- TOPBAR -->
+
+            <header class="topbar">
+
+                <div>
+                    <h1>Admin Dashboard</h1>
+                    <p>Electricity Billing Management System</p>
+                </div>
+
+                <div class="admin-info">
+                    <div class="admin-avatar">A</div>
+                    <span>Administrator</span>
+                </div>
+
+            </header>
+
+
+            <!-- OVERVIEW -->
+
+            <section id="overview">
+
+                <h2 class="section-title">System Overview</h2>
+
+                <div class="summary-cards">
+
+                    <div class="summary-card">
+                        <p>Total Customers</p>
+                        <h3 id="totalCustomers">0</h3>
+                    </div>
+
+                    <div class="summary-card">
+                        <p>Total Bills</p>
+                        <h3 id="totalBills">0</h3>
+                    </div>
+
+                    <div class="summary-card">
+                        <p>Paid Payments</p>
+                        <h3 id="paidPayments">0</h3>
+                    </div>
+
+                    <div class="summary-card">
+                        <p>Pending Payments</p>
+                        <h3 id="pendingPayments">0</h3>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- CUSTOMERS -->
+
+               
+<section id="customers" class="dashboard-section">
+
+    <h2 class="section-title">Manage Customers</h2>
+
+    <div class="table-container">
+
+        <table>
+
+            
+<thead>
+    <tr>
+        <th>Customer ID</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Mobile</th>
+        <th>Address</th>
+        <th>Connection Type</th>
+        <th>Meter Type</th>
+        <th>Meter Number</th>
+        <th>Status</th>
+        <th>Action</th>
+    </tr>
+</thead>
+
+
+            <tbody id="customerTable">
+
+                <tr>
+                    <td colspan="9">
+                        No customer records available.
+                    </td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+
+            <!-- BILLS -->
+
+            
+<section id="bills" class="dashboard-section">
+
+    <h2 class="section-title">Manage Electricity Bills</h2>
+
+    <div class="table-container">
+
+        <table>
+
+            <thead>
+                <tr>
+                    <th>Bill ID</th>
+                    <th>Customer ID</th>
+                    <th>Customer Name</th>
+                    <th>Billing Date</th>
+                    <th>Units</th>
+                    <th>Amount</th>
+                    <th>Due Date</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody id="adminBillTable">
+
+                <tr>
+                    <td colspan="8">
+                        No bill records available.
+                    </td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</section>
+
+
+
+            <!-- PAYMENTS -->
+
+            <section id="payments" class="dashboard-section">
+
+                <h2 class="section-title">Payment Management</h2>
+
+                <div class="table-container">
+
+                    <table>
+
+                        <thead>
+                            <tr>
+                                <th>Payment ID</th>
+                                <th>Customer ID</th>
+                                <th>Date</th>
+                                <th>Amount</th>
+                                <th>Payment Method</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="adminPaymentTable">
+
+                            <tr>
+                                <td colspan="6">
+                                    No payment records available.
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+
+            <!-- REPORTS -->
+
+            <section id="reports" class="dashboard-section">
+
+                <h2 class="section-title">Reports</h2>
+
+                <div class="report-cards">
+
+                    <div class="report-card">
+                        <h3>Customer Report</h3>
+                        <p>View registered customer information.</p>
+                        <button type="button" id="customerReportButton">
+                            View Report
+                        </button>
+                    </div>
+
+                    <div class="report-card">
+                        <h3>Billing Report</h3>
+                        <p>View generated electricity bills.</p>
+                        <button type="button" id="billingReportButton">
+                            View Report
+                        </button>
+                    </div>
+
+                    <div class="report-card">
+                        <h3>Payment Report</h3>
+                        <p>View paid and pending payment records.</p>
+                        <button type="button" id="paymentReportButton">
+                            View Report
+                        </button>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <footer>
+                <p>© 2026 ElectroBill. All Rights Reserved.</p>
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="admin-dashboard.js"></script>
+
+</body>
+</html>

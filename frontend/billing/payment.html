@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Electricity Bill Payment | ElectroBill</title>
+    <link rel="stylesheet" href="payment.css">
+</head>
+<body>
+
+    <header class="topbar">
+        <a href="../customer/customer-dashboard.html" class="back-link">
+            ← Back to Dashboard
+        </a>
+        <h2>Electro<span>Bill</span></h2>
+    </header>
+
+    <main class="container">
+
+        <section class="page-heading">
+            <h1>Electricity Bill Payment</h1>
+            <p>Review your bill and complete the demo payment.</p>
+        </section>
+
+        <section class="payment-card">
+
+            <h2>Bill Details</h2>
+
+            <div class="detail-row">
+                <span>Customer Name</span>
+                <strong id="customerName">Customer</strong>
+            </div>
+
+            <div class="detail-row">
+                <span>Connection ID</span>
+                <strong id="connectionId">--</strong>
+            </div>
+
+            <div class="detail-row">
+                <span>Billing Month</span>
+                <strong id="billingMonth">--</strong>
+            </div>
+
+            <div class="detail-row">
+                <span>Units Consumed</span>
+                <strong id="unitsConsumed">--</strong>
+            </div>
+
+            <div class="detail-row total">
+                <span>Total Amount</span>
+                <strong id="totalAmount">₹0.00</strong>
+            </div>
+
+            <h2 class="payment-heading">Select Payment Method</h2>
+
+            <form id="paymentForm">
+
+                <label class="payment-option">
+                    <input type="radio" name="paymentMethod"
+                        value="UPI" required>
+                    UPI
+                </label>
+
+                <label class="payment-option">
+                    <input type="radio" name="paymentMethod"
+                        value="Debit/Credit Card">
+                    Debit / Credit Card
+                </label>
+
+                <label class="payment-option">
+                    <input type="radio" name="paymentMethod"
+                        value="Net Banking">
+                    Net Banking
+                </label>
+
+                <button type="submit">Pay Now</button>
+
+            </form>
+
+            <p class="demo-note">
+                Demo Mode: No real money will be transferred.
+                Payment gateway integration will be added later.
+            </p>
+
+            <p id="paymentMessage"></p>
+
+        </section>
+
+    </main>
+
+    <script src="payment.js"></script>
+</body>
+</html>

@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculate Electricity Bill | ElectroBill</title>
+    <link rel="stylesheet" href="calculate-bill.css">
+</head>
+<body>
+
+    <header class="topbar">
+        <a href="../customer/customer-dashboard.html" class="back-link">
+            ← Back to Dashboard
+        </a>
+        <h2>Electro<span>Bill</span></h2>
+    </header>
+
+    <main class="container">
+        <section class="page-heading">
+            <h1>Electricity Bill Calculator</h1>
+            <p>Enter your meter readings to calculate your electricity bill.</p>
+        </section>
+
+        <section class="calculator-card">
+            <h2>Enter Billing Details</h2>
+
+            <form id="billForm">
+
+                <div class="form-group">
+                    <label for="customerId">Customer ID</label>
+                    <input type="text" id="customerId" readonly>
+                </div>
+
+                <div class="form-group">
+                    <label for="meterNumber">Meter Number</label>
+                    <input type="text" id="meterNumber" readonly>
+                </div>
+
+                <div class="form-group">
+                    <label for="connectionType">Connection Type</label>
+                    <select id="connectionType" required>
+                        <option value="">Select Connection Type</option>
+                        <option value="Domestic">Domestic</option>
+                        <option value="Commercial">Commercial</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="billingMonth">Billing Month</label>
+                    <input type="month" id="billingMonth" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="previousReading">Previous Meter Reading</label>
+                    <input type="number" id="previousReading"
+                        placeholder="Enter previous reading" min="0" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="currentReading">Current Meter Reading</label>
+                    <input type="number" id="currentReading"
+                        placeholder="Enter current reading" min="0" required>
+                </div>
+
+                <button type="submit" id="calculateBtn">
+                    Calculate Bill
+                </button>
+
+            </form>
+        </section>
+
+        <section class="result-card" id="billResult">
+            <h2>Bill Summary</h2>
+
+            <div class="result-row">
+                <span>Customer ID</span>
+                <strong id="resultConnection">--</strong>
+            </div>
+
+            <div class="result-row">
+                <span>Connection Type</span>
+                <strong id="resultType">--</strong>
+            </div>
+
+            <div class="result-row">
+                <span>Billing Month</span>
+                <strong id="resultMonth">--</strong>
+            </div>
+
+            <div class="result-row">
+                <span>Units Consumed</span>
+                <strong id="resultUnits">0 Units</strong>
+            </div>
+
+            <div class="result-row">
+                <span>Energy Charges</span>
+                <strong id="energyCharges">₹0</strong>
+            </div>
+
+            <div class="result-row">
+                <span>Fixed Charges</span>
+                <strong id="fixedCharges">₹0</strong>
+            </div>
+
+            <div class="result-row total">
+                <span>Total Bill Amount</span>
+                <strong id="totalAmount">₹0</strong>
+            </div>
+
+            <p class="note">
+                Note: Final tariff rates and bill calculation rules
+                will be configured through the Java backend.
+            </p>
+        </section>
+    </main>
+
+    <script src="calculate-bill.js"></script>
+</body>
+</html>

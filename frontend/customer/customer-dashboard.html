@@ -1,0 +1,286 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Customer Dashboard | ElectroBill</title>
+
+    <link rel="stylesheet" href="customer-dashboard.css">
+</head>
+
+<body>
+
+    <div class="dashboard-container">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <h2 class="logo">ElectroBill</h2>
+
+            <p class="sidebar-title">CUSTOMER PANEL</p>
+
+            <nav>
+                <a href="#overview" class="active">Dashboard</a>
+                <a href="#profile">My Profile</a>
+                <a href="#connection">Connection Details</a>
+                <a href="#current-bill">Current Bill</a>
+                <a href="../billing/calculate-bill.html">Calculate Bill</a>
+                <a href="#bill-history">Bill History</a>
+                <a href="#payments">Payment History</a>
+            </nav>
+
+            <a href="customer-login.html" class="logout-link">
+                Logout
+            </a>
+
+        </aside>
+
+
+        <!-- MAIN CONTENT -->
+
+        <main class="main-content">
+
+            <!-- TOP BAR -->
+
+            <header class="topbar">
+
+                <div>
+                    <h1>Customer Dashboard</h1>
+                    <p>Manage your electricity account</p>
+                </div>
+
+                <div class="user-info">
+                    <div class="user-avatar">C</div>
+                    <span>Customer</span>
+                </div>
+
+            </header>
+
+
+            <!-- OVERVIEW -->
+
+            <section id="overview">
+
+                <h2 class="section-title">Account Overview</h2>
+
+                <div class="summary-cards">
+
+                    <div class="summary-card">
+                        <p>Connection Type</p>
+                        <h3 id="connectionType">--</h3>
+                    </div>
+
+                    <div class="summary-card">
+                        <p>Current Bill</p>
+                        <h3 id="currentBill">₹0.00</h3>
+                    </div>
+
+                    <div class="summary-card">
+                        <p>Payment Status</p>
+                        <h3 id="paymentStatus">Pending</h3>
+                    </div>
+
+                    <div class="summary-card">
+                        <p>Units Consumed</p>
+                        <h3 id="unitsConsumed">0 Units</h3>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- PROFILE -->
+
+            <section id="profile" class="dashboard-section">
+
+                <h2 class="section-title">My Profile</h2>
+
+                <div class="content-card">
+
+                    <div class="detail-row">
+                        <span>Customer Name</span>
+                        <strong id="customerName">Not Available</strong>
+                    </div>
+
+                    <div class="detail-row">
+                        <span>Email Address</span>
+                        <strong id="customerEmail">Not Available</strong>
+                    </div>
+
+                    <div class="detail-row">
+                        <span>Mobile Number</span>
+                        <strong id="customerPhone">Not Available</strong>
+                    </div>
+
+                    <div class="detail-row">
+                        <span>Address</span>
+                        <strong id="customerAddress">Not Available</strong>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- CONNECTION DETAILS -->
+
+            <section id="connection" class="dashboard-section">
+
+                <h2 class="section-title">Connection Details</h2>
+
+                <div class="content-card">
+
+                    <div class="detail-row">
+                        <span>Customer ID</span>
+                        <strong id="connectionId">Not Assigned</strong>
+                    </div>
+
+                    <div class="detail-row">
+                        <span>Connection Type</span>
+                        <strong id="connectionDetailsType">Not Available</strong>
+                    </div>
+
+                    <div class="detail-row">
+                         <span>Meter Type</span>
+                         <strong id="meterType">Not Available</strong>
+                    </div>
+
+                    <div class="detail-row">
+                        <span>Meter Number</span>
+                        <strong id="meterNumber">Not Assigned</strong>
+                    </div>
+
+                    <div class="detail-row">
+                        <span>Connection Status</span>
+                        <strong id="connectionStatus">Not Available</strong>
+                    </div>
+
+                </div>
+
+            </section>
+
+
+            <!-- CURRENT BILL -->
+
+            <section id="current-bill" class="dashboard-section">
+
+                <h2 class="section-title">Current Electricity Bill</h2>
+
+                <div class="content-card">
+
+                    <div class="bill-header">
+                        <div>
+                            <p>Amount Payable</p>
+                            <h2 id="billAmount">₹0.00</h2>
+                        </div>
+
+                        <span class="pending-badge" id="billStatus">
+                            Pending
+                        </span>
+                    </div>
+
+                    <div class="detail-row">
+                        <span>Billing Date</span>
+                        <strong id="billingMonth">--</strong>
+                    </div>
+
+                    <div class="detail-row">
+                        <span>Units Consumed</span>
+                        <strong id="billUnits">0 Units</strong>
+                    </div>
+
+                    <div class="detail-row">
+                        <span>Due Date</span>
+                        <strong id="dueDate">Not Available</strong>
+                    </div>
+
+                    <button type="button" id="payNowButton">
+                        Pay Now
+                    </button>
+
+                </div>
+
+            </section>
+
+
+            <!-- BILL HISTORY -->
+
+            <section id="bill-history" class="dashboard-section">
+
+                <h2 class="section-title">Bill History</h2>
+
+                <div class="table-container">
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Bill ID</th>
+                                <th>Month</th>
+                                <th>Units</th>
+                                <th>Amount</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="billHistoryTable">
+                            <tr>
+                                <td colspan="5">No bill records available.</td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+
+            <!-- PAYMENT HISTORY -->
+
+            <section id="payments" class="dashboard-section">
+
+                <h2 class="section-title">Payment History</h2>
+
+                <div class="table-container">
+
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Payment ID</th>
+                                <th>Date</th>
+                                <th>Amount</th>
+                                <th>Payment Status</th>
+                                <th>Receipt</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="paymentHistoryTable">
+                            <tr>
+                                <td colspan="5">No payment records available.</td>
+                            </tr>
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+
+            <footer>
+                <p>© 2026 ElectroBill. All Rights Reserved.</p>
+            </footer>
+
+        </main>
+
+    </div>
+
+    <script src="customer-dashboard.js"></script>
+
+</body>
+</html>

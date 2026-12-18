@@ -1,0 +1,102 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Admin Login | ElectroBill</title>
+
+    <link rel="stylesheet" href="admin-login.css">
+</head>
+
+<body>
+
+    <div class="admin-container">
+
+        <!-- LEFT SECTION -->
+
+        <div class="admin-left">
+
+            <h1>ElectroBill</h1>
+
+            <h2>Admin Control Panel</h2>
+
+            <p>
+                Manage electricity connections, customers,
+                billing records and payment information
+                through the admin dashboard.
+            </p>
+
+            <a href="../index.html">← Back to Home</a>
+
+        </div>
+
+
+        <!-- RIGHT SECTION -->
+
+        <div class="admin-right">
+
+            <div class="admin-box">
+
+                <div class="admin-icon">
+                    ⚡
+                </div>
+
+                <h2>Admin Login</h2>
+
+                <p>Sign in to access the administration panel</p>
+
+                <form id="adminLoginForm">
+
+                    <div class="input-group">
+
+                        <label for="adminEmail">Admin Email</label>
+
+                        <input
+                            type="email"
+                            id="adminEmail"
+                            placeholder="Enter admin email"
+                            required
+                        >
+
+                    </div>
+
+
+                    <div class="input-group">
+
+                        <label for="adminPassword">Password</label>
+
+                        <input
+                            type="password"
+                            id="adminPassword"
+                            placeholder="Enter password"
+                            required
+                        >
+
+                    </div>
+
+
+                    <p id="adminLoginMessage"></p>
+
+                    <button type="submit">
+                        Login as Admin
+                    </button>
+
+                </form>
+
+                <div class="admin-note">
+                    <p>Authorized administrators only.</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="admin-login.js"></script>
+
+</body>
+</html>

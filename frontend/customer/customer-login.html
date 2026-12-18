@@ -1,0 +1,109 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Customer Login | ElectroBill</title>
+
+    <link rel="stylesheet" href="customer-login.css">
+</head>
+
+<body>
+
+    <div class="login-container">
+
+        <div class="login-left">
+
+            <a href="../index.html" class="back-home">← Back to Home</a>
+
+            <div class="brand">
+                ⚡ ELECTRO<span>BILL</span>
+            </div>
+
+            <h1>Welcome Back!</h1>
+
+            <p class="subtitle">
+                Login to your customer account and manage
+                your electricity bills easily.
+            </p>
+
+            <div class="login-features">
+                <p>✓ View your electricity bills</p>
+                <p>✓ Pay your bills online</p>
+                <p>✓ Track payment history</p>
+                <p>✓ Manage your account</p>
+            </div>
+
+        </div>
+
+        <div class="login-right">
+
+            <div class="form-box">
+
+                <div class="form-icon">👤</div>
+
+                <h2>Customer Login</h2>
+
+                <p class="form-description">
+                    Enter your account details to continue.
+                </p>
+
+                <form id="customerLoginForm">
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input
+                            type="email"
+                            id="email"
+                            placeholder="Enter your email"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="password">Password</label>
+
+                        <input
+                            type="password"
+                            id="password"
+                            placeholder="Enter your password"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-options">
+                        <label class="remember">
+                            <input type="checkbox" id="rememberMe">
+                            Remember me
+                        </label>
+
+                        <a href="#" id="forgotPassword">
+                            Forgot Password?
+                        </a>
+                    </div>
+
+                    <button type="submit" class="login-submit">
+                        Login to Account →
+                    </button>
+
+                    <p id="loginMessage"></p>
+
+                </form>
+
+                <div class="signup-link">
+                    Don't have an account?
+                    <a href="customer-signup.html">Create Account</a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="customer-login.js"></script>
+
+</body>
+</html>

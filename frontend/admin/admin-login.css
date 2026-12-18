@@ -1,0 +1,201 @@
+
+/* ===== ADMIN LOGIN PAGE ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: #071b3a;
+    color: #ffffff;
+}
+
+.admin-container {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* LEFT SECTION */
+
+.admin-left {
+    width: 40%;
+    background: linear-gradient(135deg, #071b3a, #0b3970);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px;
+}
+
+.admin-left h1 {
+    font-size: 38px;
+    color: #56b4f5;
+    margin-bottom: 35px;
+}
+
+.admin-left h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+.admin-left p {
+    color: #c5d8ec;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.admin-left a {
+    color: #56b4f5;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* RIGHT SECTION */
+
+.admin-right {
+    width: 60%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.admin-box {
+    width: 100%;
+    max-width: 430px;
+    padding: 40px;
+    background: #0c2345;
+    border: 1px solid #1c4778;
+    border-radius: 15px;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.25);
+    text-align: center;
+}
+
+.admin-icon {
+    width: 65px;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #123e69;
+    border-radius: 50%;
+    font-size: 30px;
+    margin: 0 auto 20px;
+}
+
+.admin-box h2 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+.admin-box > p {
+    color: #a9bfd8;
+    font-size: 14px;
+    margin-bottom: 30px;
+}
+
+/* INPUT FIELDS */
+
+.input-group {
+    text-align: left;
+    margin-bottom: 22px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 9px;
+    color: #d9e8f8;
+    font-size: 14px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 13px 14px;
+    background: #071b3a;
+    border: 1px solid #31577e;
+    border-radius: 7px;
+    color: #ffffff;
+    font-size: 14px;
+    outline: none;
+}
+
+.input-group input:focus {
+    border-color: #56b4f5;
+}
+
+/* LOGIN BUTTON */
+
+.admin-box button {
+    width: 100%;
+    padding: 14px;
+    background: #1685d4;
+    border: none;
+    border-radius: 7px;
+    color: #ffffff;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.admin-box button:hover {
+    background: #56b4f5;
+    color: #071b3a;
+}
+
+/* MESSAGE */
+
+#adminLoginMessage {
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+/* ADMIN NOTE */
+
+.admin-note {
+    margin-top: 25px;
+    padding-top: 18px;
+    border-top: 1px solid #31577e;
+}
+
+.admin-note p {
+    color: #a9bfd8;
+    font-size: 13px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 850px) {
+
+    .admin-container {
+        flex-direction: column;
+    }
+
+    .admin-left,
+    .admin-right {
+        width: 100%;
+    }
+
+    .admin-left {
+        padding: 35px;
+    }
+
+    .admin-left h1 {
+        margin-bottom: 20px;
+    }
+}
+
+@media (max-width: 500px) {
+
+    .admin-box {
+        padding: 28px 20px;
+    }
+
+    .admin-left h2 {
+        font-size: 24px;
+    }
+}
